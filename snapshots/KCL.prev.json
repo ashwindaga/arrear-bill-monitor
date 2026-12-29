@@ -1392,7 +1392,7 @@
   "L3_APPROVER": "",
   "L3_HOLD_REASON": "",
   "LEVEL1_APPR_DATE": "",
-  "LEVEL1_STATUS": "",
+  "LEVEL1_STATUS": "Approve",
   "LEVEL2_APPR_DATE": "",
   "LEVEL2_STATUS": "",
   "LEVEL3_APPR_DATE": "",
@@ -1400,8 +1400,8 @@
   "PAY_AMT": ""
  },
  "KANK-RMS:201819-PBPSP": {
-  "ADVICE_DATE": "",
-  "ADVICE_NO": "",
+  "ADVICE_DATE": "28-DEC-2026",
+  "ADVICE_NO": "262773602708",
   "BILL": "KANK-RMS:201819-PBPSP",
   "DOC_DATE": "02-NOV-2026",
   "DOC_NUM": "02112026-55",
@@ -1417,7 +1417,7 @@
   "LEVEL2_STATUS": "Approve",
   "LEVEL3_APPR_DATE": "03-DEC-2026",
   "LEVEL3_STATUS": "Approve",
-  "PAY_AMT": ""
+  "PAY_AMT": "24160"
  },
  "KANK-RMS:201819-PBPWC": {
   "ADVICE_DATE": "",
