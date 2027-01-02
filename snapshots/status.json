@@ -1,40 +1,40 @@
 {
- "last_checked": "2027-01-01T17:57:48+00:00",
+ "last_checked": "2027-01-02T03:34:18+00:00",
  "mills": {
   "GS": {
    "bills": 66,
-   "error": null,
+   "error": "Page.goto: net::ERR_CONNECTION_REFUSED at http://117.232.134.137:8080/apex/f?p=123:101\nCall log:\n  - navigating to \"http://117.232.134.137:8080/apex/f?p=123:101\", waiting until \"load\"\n",
    "last_changed": "2026-12-02T17:09:50+00:00",
    "last_success": "2027-01-01T17:57:48+00:00",
-   "ok": true
+   "ok": false
   },
   "KCL": {
    "bills": 93,
-   "error": null,
+   "error": "Page.goto: net::ERR_CONNECTION_REFUSED at http://117.232.134.137:8080/apex/f?p=123:101\nCall log:\n  - navigating to \"http://117.232.134.137:8080/apex/f?p=123:101\", waiting until \"load\"\n",
    "last_changed": "2026-12-31T15:54:22+00:00",
    "last_success": "2027-01-01T17:57:48+00:00",
-   "ok": true
+   "ok": false
   },
   "Kaliaganj": {
    "bills": 10,
-   "error": null,
+   "error": "Page.goto: net::ERR_CONNECTION_REFUSED at http://117.232.134.137:8080/apex/f?p=123:101\nCall log:\n  - navigating to \"http://117.232.134.137:8080/apex/f?p=123:101\", waiting until \"load\"\n",
    "last_changed": "2026-11-27T08:53:02+00:00",
    "last_success": "2027-01-01T17:57:48+00:00",
-   "ok": true
+   "ok": false
   },
   "Naffarchandra": {
    "bills": 73,
-   "error": null,
+   "error": "Page.goto: net::ERR_CONNECTION_REFUSED at http://117.232.134.137:8080/apex/f?p=123:101\nCall log:\n  - navigating to \"http://117.232.134.137:8080/apex/f?p=123:101\", waiting until \"load\"\n",
    "last_changed": "2027-01-01T09:58:48+00:00",
    "last_success": "2027-01-01T17:57:48+00:00",
-   "ok": true
+   "ok": false
   },
   "Tepcon": {
    "bills": 59,
-   "error": null,
+   "error": "Page.goto: net::ERR_CONNECTION_REFUSED at http://117.232.134.137:8080/apex/f?p=123:101\nCall log:\n  - navigating to \"http://117.232.134.137:8080/apex/f?p=123:101\", waiting until \"load\"\n",
    "last_changed": "2027-01-01T09:58:48+00:00",
    "last_success": "2027-01-01T17:57:48+00:00",
-   "ok": true
+   "ok": false
   }
  }
 }
